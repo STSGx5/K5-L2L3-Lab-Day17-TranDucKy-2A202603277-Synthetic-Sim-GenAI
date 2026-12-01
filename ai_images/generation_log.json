@@ -1,0 +1,327 @@
+[
+  {
+    "file": "g1_03.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, residential street, a child stepping out from behind a parked city bus, dry overcast morning",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 1803,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g1_04.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, residential street, a child stepping out from behind a parked city bus, dry overcast morning",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 1804,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g1_05.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, residential street, a child stepping out from behind a parked city bus, dry overcast morning",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 1805,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g1_06.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, residential street, a child stepping out from behind a parked city bus, dry overcast morning",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 1806,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g2_01.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, Hanoi street at night, heavy rain, pedestrian crossing the road, wet road reflections, headlights",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 1901,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g2_02.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, Hanoi street at night, heavy rain, pedestrian crossing the road, wet road reflections, headlights",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 1902,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g2_03.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, Hanoi street at night, heavy rain, pedestrian crossing the road, wet road reflections, headlights",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 1903,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g2_06.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, Hanoi street at night, heavy rain, pedestrian crossing the road, wet road reflections, headlights",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 1906,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g3_01.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, narrow alley, parked cars on both sides, several people walking, daytime",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2001,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g3_02.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, narrow alley, parked cars on both sides, several people walking, daytime",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2002,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g3_03.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, narrow alley, parked cars on both sides, several people walking, daytime",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2003,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g3_04.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, narrow alley, parked cars on both sides, several people walking, daytime",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2004,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g3_05.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, narrow alley, parked cars on both sides, several people walking, daytime",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2005,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g3_06.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, narrow alley, parked cars on both sides, several people walking, daytime",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2006,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g3_07.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, narrow alley, parked cars on both sides, several people walking, daytime",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2007,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g4_01.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, road in dense fog (or strong backlit sun glare), bus and cars ahead, person on the roadside",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2101,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g4_02.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, road in dense fog (or strong backlit sun glare), bus and cars ahead, person on the roadside",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2102,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g4_04.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, road in dense fog (or strong backlit sun glare), bus and cars ahead, person on the roadside",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2104,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g4_06.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, road in dense fog (or strong backlit sun glare), bus and cars ahead, person on the roadside",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2106,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g5_01.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, crowded city street at rush hour, buses, cars, pedestrians crossing",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2201,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g5_02.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, crowded city street at rush hour, buses, cars, pedestrians crossing",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2202,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g5_03.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, crowded city street at rush hour, buses, cars, pedestrians crossing",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2203,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g5_04.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, crowded city street at rush hour, buses, cars, pedestrians crossing",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2204,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g5_05.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, crowded city street at rush hour, buses, cars, pedestrians crossing",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2205,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  },
+  {
+    "file": "g5_06.png",
+    "prompt": "forward-facing dashcam photograph, wide angle, realistic, documentary road safety dataset, Vietnam, crowded city street at rush hour, buses, cars, pedestrians crossing",
+    "negative": "close-up, selfie, distorted limbs, extra limbs, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, painting, blurry, low quality",
+    "seed": 2206,
+    "steps": 30,
+    "guidance": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  }
+]
